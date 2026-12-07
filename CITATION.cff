@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use KLAIC in your research, please cite the following paper."
+title: "KLAIC"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Yizhi
+  - family-names: Zhang
+    given-names: Menghuan
+repository-code: "https://github.com/ZhangMenghuan-Tongji/KLAIC"
+license: MIT
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zhang
+      given-names: Yizhi
+    - family-names: Zhang
+      given-names: Menghuan
+  title: "Improving phosphoproteomic kinase activity inference by contextual refinement of Kinase Library relationships"
+  journal: "Molecular & Cellular Proteomics"
+  year: 2026
+  doi: "10.1016/j.mcpro.2026.101713"
+  start: "101713"
