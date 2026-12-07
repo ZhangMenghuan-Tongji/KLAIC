@@ -2,7 +2,7 @@
 
 ![label1](https://img.shields.io/badge/license-MIT-green)
 
-**| [Overview](#overview) | [Installation](#installation) | [Usage](#usage) | [Data](#data) | [Outputs](#outputs) | [Paper reproduction](#paper-reproduction) |**
+**| [Overview](#overview) | [Publication](#publication) | [Citation](#citation) | [Installation](#installation) | [Usage](#usage) | [Data](#data) | [Outputs](#outputs) | [Paper reproduction](#paper-reproduction) |**
 
 ---
 
@@ -17,6 +17,31 @@
 3. **Filters** KL-derived KSRs by cellular context — subcellular co-localization from [DeepLoc](https://services.healthtech.dtu.dk/services/DeepLoc-2.1/) or protein-protein association from [STRING](https://string-db.org/) and [Buljan et al.](https://doi.org/10.1016/j.molcel.2020.07.001) — to retain biologically plausible interactions.
 4. **Infers** kinase activity using RoKAI-style z-score aggregation over context-approved substrates.
 
+---
+
+## Publication
+
+Zhang, Y., & Zhang, M. (2026).
+**Improving phosphoproteomic kinase activity inference by contextual refinement of Kinase Library relationships.**
+*Molecular & Cellular Proteomics*, 101713.
+
+- [Full-text Article](https://doi.org/10.1016/j.mcpro.2026.101713)
+- [PubMed](https://pubmed.ncbi.nlm.nih.gov/43078448/)
+
+## Citation
+
+If you use KLAIC or its kinase-substrate relationship resources in your research, please cite our paper:
+
+```bibtex
+@article{Zhang2026KLAIC,
+  title   = {Improving phosphoproteomic kinase activity inference by contextual refinement of {Kinase Library} relationships},
+  author  = {Zhang, Yizhi and Zhang, Menghuan},
+  journal = {Molecular & Cellular Proteomics},
+  year    = {2026},
+  pages   = {101713},
+  doi     = {10.1016/j.mcpro.2026.101713}
+}
+```
 ---
 
 ## Installation
